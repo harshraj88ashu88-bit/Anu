@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hi Anu 🌹</title>
+<style>
+body{font-family:Arial;text-align:center;background:#fff0f6;height:100vh;overflow:hidden;}
+h1{color:pink;margin-top:40px;}
+button{padding:12px 25px;font-size:18px;border:none;border-radius:25px;cursor:pointer;}
+#yes{background:red;color:white;margin-right:20px;}
+#no{background:purple;color:white;position:absolute;}
+.move{animation: moveText 2s infinite alternate;}
+@keyframes moveText{from{transform:translateX(-20px);}to{transform:translateX(20px);}}
+</style>
+</head>
+<body>
+<h1>Hi Anu 🌹 I have something very special to ask you…<br>Please answer honestly 😊</h1>
+<h2>Hey will you be my Valentine 💝 anu ❤️😢</h2>
+<button id="yes" onclick="openLove()">Yes</button>
+<button id="no" onmouseover="moveNo()">No</button>
+<script>
+function moveNo(){
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+    document.getElementById("no").style.left = x + "px";
+    document.getElementById("no").style.top = y + "px";
+}
+function openLove(){
+    let win = window.open("");
+    win.document.write(`
+    <body style="text-align:center;font-family:Arial;background:#eaffea;">
+    <h1 class="move" style="color:green;font-weight:bold;">
+    Take a screenshot and send it to your Boyfriend ❤️
+    </h1>
+    <p style="color:green;font-size:26px;font-weight:bold;">
+    You are my love, my peace, my happiness. Without you, everything feels incomplete.
+    </p>
+    <p style="color:green;font-size:26px;font-weight:bold;">
+    From the day you came into my life, my heart chose you—and it still chooses you every single day.
+    </p>
+    <p style="color:green;font-size:26px;font-weight:bold;">
+    I don’t want a perfect story, I just want you in every chapter of my life.
+    </p>
+    </body>
+    `);
+}
+</script>
+</body>
+</html>
